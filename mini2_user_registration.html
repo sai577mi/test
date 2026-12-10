@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Registration Form</title>
+</head>
+<body>
+<h1>User Registration Form</h1>
+<form action="#" method="post" enctype="multipart/form-data">
+<fieldset>
+<legend>Personal Details</legend>
+<p><label for="fullname">Full Name:</label>
+<input type="text" id="fullname" name="fullname" required aria-required="true"></p>
+<p><label for="email">Email:</label>
+<input type="email" id="email" name="email" required aria-required="true"></p>
+<p><label for="pass">Password:</label>
+<input type="password" id="pass" name="password" minlength="6" required aria-required="true"></p>
+<p><label for="confirm">Confirm Password:</label>
+<input type="password" id="confirm" name="confirm_password" minlength="6" required aria-required="true"></p>
+<p><label for="birth">Date of Birth:</label>
+<input type="date" id="birth" name="dob" required aria-required="true"></p>
+<p>Gender:
+<input type="radio" id="gmale" name="gender" value="Male" required><label for="gmale">Male</label>
+<input type="radio" id="gfemale" name="gender" value="Female"><label for="gfemale">Female</label>
+<input type="radio" id="gother" name="gender" value="Other"><label for="gother">Other</label></p>
+</fieldset>
+<fieldset>
+<legend>Skills and Other Details</legend>
+<p>Skills:
+<input type="checkbox" id="skillhtml" name="skills" value="HTML"><label for="skillhtml">HTML</label>
+<input type="checkbox" id="skillcss" name="skills" value="CSS"><label for="skillcss">CSS</label>
+<input type="checkbox" id="skilljs" name="skills" value="JavaScript"><label for="skilljs">JavaScript</label></p>
+<p><label for="country">Country:</label>
+<select id="country" name="country" required aria-required="true">
+<option value="">Select Country</option><option>India</option><option>United States</option><option>United Kingdom</option><option>Australia</option>
+</select></p>
+<p><label for="photo">Profile Photo:</label>
+<input type="file" id="photo" name="photo" accept="image/*"></p>
+</fieldset>
+<p><button type="submit">Submit</button> <button type="reset">Reset</button></p>
+</form>
+</body>
+</html>

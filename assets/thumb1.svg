@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 800 500">
+<rect width="100" height="100" fill="#dceeff"/><circle cx="620" cy="115" r="65" fill="#ffd166"/>
+<path d="M0 360 L180 180 L330 360 L480 150 L800 390 V500 H0Z" fill="#5b8c5a"/>
+<path d="M0 410 L240 280 L430 420 L610 260 L800 430 V500 H0Z" fill="#2f6f55"/>
+<text x="400" y="465" font-size="34" text-anchor="middle" fill="white" font-family="Arial">Sample Image</text></svg>
